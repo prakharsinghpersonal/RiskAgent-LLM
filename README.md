@@ -1,0 +1,1 @@
+# RiskAgent-LLM\n\n**RiskAgent: Multi-Modal LLM Automation - Multi-agent AI system utilizing LangChain and GPT-4 to autonomously review risk assessments.**\n\n## Tech Stack\n- Python\n- LangChain\n- OpenAI API\n- AWS\n- REST APIs\n
